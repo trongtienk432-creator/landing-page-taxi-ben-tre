@@ -1,0 +1,120 @@
+0. THANH GỌI CỐ ĐỊNH (Sticky Bar, luôn hiện ở đáy màn hình mobile)
+Nút trái (60%, màu nổi)	Nút phải (40%)
+📞 GỌI XE: 077 827 8787	💬 Nhắn Zalo
+
+Code: <a href="tel:0778278787"> và <a href="https://zalo.me/0778278787">
+
+1. HERO (màn hình đầu tiên)
+
+H1: Taxi Bến Tre 4 – 7 Chỗ, Gọi Là Có Xe Đón Tận Nơi
+
+Sub: Đưa đón trong tỉnh, đi TP.HCM, sân bay và các tỉnh miền Tây. Báo giá trọn gói ngay khi gọi, không phát sinh phụ phí ngoài thỏa thuận.
+
+3 điểm tin cậy:
+
+✅ Hoạt động 24/7, cả lễ Tết
+✅ Báo giá trước, chốt giá trước khi đi
+✅ Xe 4 – 7 chỗ, tài xế rành đường địa phương
+
+CTA chính: 📞 GỌI NGAY 077 827 8787
+CTA phụ: Đặt xe theo lịch ↓
+
+Microcopy dưới nút: Bấm để gọi, tổng đài nghe máy cả ngày lẫn đêm.
+
+2. CHỌN NHU CẦU (4 thẻ, mỗi thẻ có nút gọi)
+Dịch vụ	Mô tả ngắn	CTA
+🚖 Taxi nội tỉnh	Đón trả tận nhà trong TP Bến Tre và các khu vực lân cận	Gọi xe ngay
+✈️ Đưa đón sân bay	Tân Sơn Nhất, Cần Thơ. Hẹn giờ trước, tài xế chờ sẵn	Đặt lịch bay
+🛣️ Đi TP.HCM & liên tỉnh	Một chiều hoặc khứ hồi, giá trọn gói báo trước	Hỏi giá tuyến
+🧳 Hợp đồng du lịch & sự kiện	Theo ngày hoặc theo chuyến: du lịch, đám cưới, đưa đón công nhân	Nhận báo giá
+3. KHU VỰC PHỤC VỤ (mỗi khu một nút gọi, tốt cho SEO địa phương)
+
+H2: Có Xe Phục Vụ Tại Tất Cả Khu Vực Bến Tre
+
+Khu vực	Nội dung
+Taxi TP Bến Tre	Đón nhanh trong nội thành, đi bệnh viện, bến xe, chợ
+Taxi Châu Thành	Đưa đón khu công nghiệp, đi TP.HCM, đi sân bay
+Taxi Giồng Trôm	Đón tận nhà, đi tỉnh và đi sân bay theo lịch hẹn
+Taxi Mỏ Cày Nam	Xe 4 – 7 chỗ, đưa rước công nhân và khách đi xa
+Taxi Mỏ Cày Bắc	Đi nội tỉnh, liên tỉnh, báo giá trọn gói trước chuyến
+Taxi Chợ Lách	Đưa đón khách tham quan vườn cây, đi Vĩnh Long, Cần Thơ
+Taxi Ba Tri	Đi TP Bến Tre, TP.HCM, đưa đón theo lịch hẹn
+Taxi Bình Đại	Đưa đón khách du lịch biển, đi tỉnh và đi sân bay
+Taxi Thạnh Phú	Xe đón tận nơi, hẹn giờ trước cho chuyến đi xa
+
+CTA dưới bảng: 📞 Gọi 077 827 8787, báo điểm đón là có xe
+
+4. LOẠI XE
+	Xe 4 chỗ	Xe 7 chỗ
+Phù hợp	1 – 3 khách, hành lý gọn	4 – 6 khách, gia đình, nhiều hành lý
+Dòng xe	[Điền dòng xe thật]	[Điền dòng xe thật]
+CTA	Gọi xe 4 chỗ	Gọi xe 7 chỗ
+5. BẢNG GIÁ THAM KHẢO
+
+H2: Giá Tham Khảo Các Tuyến Phổ Biến
+
+Tuyến	Xe 4 chỗ	Xe 7 chỗ
+Nội thành TP Bến Tre	[___]đ/km	[___]đ/km
+Bến Tre ⇄ TP.HCM	[___]đ	[___]đ
+Bến Tre ⇄ Sân bay Tân Sơn Nhất	[___]đ	[___]đ
+Bến Tre ⇄ Cần Thơ	[___]đ	[___]đ
+
+Giá có thể thay đổi theo thời điểm và lộ trình thực tế. Gọi tổng đài để nhận giá chính xác cho chuyến của bạn.
+
+CTA: 📞 Gọi báo giá: 077 827 8787
+
+Gợi ý CRO: chỉ cần 1 tuyến có giá thật cũng tăng tỷ lệ gọi đáng kể, vì khách taxi liên tỉnh hay ngại gọi khi chưa biết giá.
+
+6. ĐẶT XE CHỈ 3 BƯỚC
+Gọi hoặc nhắn Zalo: báo điểm đón, điểm đến và giờ đi
+Nhận báo giá: chốt giá trọn gói trước khi xe chạy
+Xe đến đón: tài xế gọi xác nhận trước khi tới
+7. VÌ SAO KHÁCH CHỌN CHÚNG TÔI
+
+(chỉ giữ những ý bạn chứng minh được)
+
+Giá rõ ràng: chốt trước chuyến, không tính thêm ngoài thỏa thuận
+Đúng giờ: đặc biệt với chuyến ra sân bay
+Tài xế địa phương: rành đường làng, đường tắt, đón được cả trong hẻm
+Phục vụ 24/7: cả đêm khuya và ngày lễ
+[Kinh nghiệm: chỉ ghi "hơn 10 năm" nếu có giấy phép hoặc hồ sơ chứng minh]
+8. FORM ĐẶT XE THEO LỊCH (rút gọn để tăng tỷ lệ gửi)
+
+H2: Đặt Xe Trước, Tài Xế Đón Đúng Giờ
+
+Trường	Placeholder
+Số điện thoại*	Số để tài xế liên hệ
+Điểm đón*	VD: Chợ Ba Tri
+Điểm đến*	VD: Sân bay Tân Sơn Nhất
+Ngày giờ đón*	Chọn ngày và giờ
+Loại xe	4 chỗ / 7 chỗ
+
+(Bỏ trường "Họ và tên" hoặc để tùy chọn, vì mỗi trường bớt đi đều giúp tăng tỷ lệ gửi form.)
+
+Nút gửi: XÁC NHẬN ĐẶT XE
+Dưới nút: Tổng đài sẽ gọi lại xác nhận. Thông tin của bạn chỉ dùng để điều xe ([Chính sách bảo mật]).
+Dòng phụ: Cần xe ngay? 📞 Gọi 077 827 8787
+
+9. CÂU HỎI THƯỜNG GẶP (tốt cho SEO/AEO)
+
+Gọi taxi Bến Tre bao lâu thì có xe?
+Tùy khu vực và thời điểm. Tổng đài sẽ báo thời gian xe đến dự kiến ngay khi bạn gọi.
+
+Đi từ Bến Tre lên TP.HCM giá bao nhiêu?
+Giá trọn gói phụ thuộc loại xe và điểm đón, trả. Gọi 077 827 8787 để nhận giá chính xác.
+
+Có đặt xe trước để ra sân bay sớm được không?
+Có. Bạn đặt lịch qua hotline hoặc form, tài xế gọi xác nhận trước giờ đón.
+
+Có nhận hợp đồng xe theo ngày đi du lịch không?
+Có. Có xe 4 và 7 chỗ theo ngày hoặc theo chuyến, báo giá trước khi ký.
+
+10. FOOTER (bắt buộc để qua Google Ads)
+
+[Tên đơn vị kinh doanh]
+
+MST hoặc giấy phép kinh doanh vận tải: [___]
+Địa chỉ: [___]
+Hotline: 077 827 8787, Zalo: 077 827 8787
+Website: taxidienbentre.online
+Chính sách bảo mật · Điều khoản dịch vụ
